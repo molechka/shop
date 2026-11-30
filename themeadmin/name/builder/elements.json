@@ -1,0 +1,68 @@
+ var _Elements = {"elements": {
+    "Headers":[
+    	{"url":"/themeadmin/name/builder/elements/header.html","height":29, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/header1.png"}
+    ],
+	"Slideshow Blocks":[
+		{"url":"/themeadmin/name/builder/elements/slideshow1.html","height":205, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/slideshow1.png", "sandbox":true, "loaderFunction":"startLayerslider"},
+		{"url":"/themeadmin/name/builder/elements/slideshow2.html","height":345, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/slideshow2.png", "sandbox":true, "loaderFunction":"startLayerslider"},
+		{"url":"/themeadmin/name/builder/elements/slideshow3.html","height":200, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/slideshow3.png", "sandbox":true, "loaderFunction":"startLayerslider"}
+	],
+    "Content Sections":[
+    	{"url":"/themeadmin/name/builder/elements/intro0.html","height":200, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/content0.png"},
+		{"url":"/themeadmin/name/builder/elements/intro1.html","height":200, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/intro1.png"},
+		{"url":"/themeadmin/name/builder/elements/intro2.html","height":195, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/intro2.png"},
+		{"url":"/themeadmin/name/builder/elements/intro3.html","height":200, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/intro3.png"},
+		{"url":"/themeadmin/name/builder/elements/intro4.html","height":185, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/intro4.png"},
+		{"url":"/themeadmin/name/builder/elements/intro6.html","height":200, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/intro6.png"},
+		{"url":"/themeadmin/name/builder/elements/intro7.html","height":210, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/intro0.png"},
+    	{"url":"/themeadmin/name/builder/elements/services1.html","height":330, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/services1.png"},
+    	{"url":"/themeadmin/name/builder/elements/testimonials1.html","height":83, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/testimonials1.png"},
+    	{"url":"/themeadmin/name/builder/elements/testimonials2.html","height":90, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/testimonials2.png"},
+    	{"url":"/themeadmin/name/builder/elements/content2.html","height":192, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/content1.png"},
+		{"url":"/themeadmin/name/builder/elements/intro5.html","height":153, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/intro5.png"},
+		{"url":"/themeadmin/name/builder/elements/content1.html","height":222, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/content8.png"},
+    	{"url":"/themeadmin/name/builder/elements/content4.html","height":74, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/content4.png"},
+		{"url":"/themeadmin/name/builder/elements/content3.html","height":192, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/content3.png"},
+		{"url":"/themeadmin/name/builder/elements/content5.html","height":353, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/content5.png"},
+		{"url":"/themeadmin/name/builder/elements/content6.html","height":200, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/content6.png"},
+		{"url":"/themeadmin/name/builder/elements/content7.html","height":200, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/content7.png"},
+		{"url":"/themeadmin/name/builder/elements/partners1.html","height":80, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/partners1.png"},
+		{"url":"/themeadmin/name/builder/elements/partners2.html","height":75, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/partners2.png"},
+		{"url":"/themeadmin/name/builder/elements/fun_facts1.html","height":54, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/funfacts1.png"},
+		{"url":"/themeadmin/name/builder/elements/social_icons.html","height":40, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/social1.png"}
+    ],
+	"Services":[
+    	{"url":"/themeadmin/name/builder/elements/services2.html","height":276, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/services2.png"},
+    	{"url":"/themeadmin/name/builder/elements/services3.html","height":280, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/services3.png"},
+    	{"url":"/themeadmin/name/builder/elements/services4.html","height":140, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/services4.png"},
+    	{"url":"/themeadmin/name/builder/elements/services5.html","height":140, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/services5.png"}
+    ],
+    "Portfolios":[
+    	{"url":"/themeadmin/name/builder/elements/portfolio1.html","height":170, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/portfolio1.png"},
+		{"url":"/themeadmin/name/builder/elements/portfolio2.html","height":265, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/portfolio2.png"}
+    ],
+	"Blog":[
+    	{"url":"/themeadmin/name/builder/elements/blog.html","height":560, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/blog1.png"}
+    ],
+    "Team":[
+    	{"url":"/themeadmin/name/builder/elements/team1.html","height":281, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/team1.png"},
+    	{"url":"/themeadmin/name/builder/elements/team2.html","height":254, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/team2.png"}
+    ],
+    "Pricing Tables":[
+    	{"url":"/themeadmin/name/builder/elements/pricing_table1.html","height":332, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/pricing1.png"},
+    	{"url":"/themeadmin/name/builder/elements/pricing_table2.html","height":202, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/pricing2.png"},
+    	{"url":"/themeadmin/name/builder/elements/pricing_table3.html","height":203, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/pricing3.png"}
+    ],
+    "Contact Forms":[
+    	{"url":"/themeadmin/name/builder/elements/newsletter1.html","height":142, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/newsletter1.png"},
+		{"url":"/themeadmin/name/builder/elements/newsletter2.html","height":175, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/newsletter2.png"},
+		{"url":"/themeadmin/name/builder/elements/newsletter3.html","height":155, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/newsletter3.png"},
+		{"url":"/themeadmin/name/builder/elements/newsletter4.html","height":144, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/newsletter4.png"},
+		{"url":"/themeadmin/name/builder/elements/contact.html","height":250, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/contact1.png"}
+    ],
+    "Footers":[
+    	{"url":"/themeadmin/name/builder/elements/footer1.html","height":45, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/footer1.png"},
+		{"url":"/themeadmin/name/builder/elements/footer2.html","height":60, "thumbnail":"/themeadmin/name/builder/elements/images/thumbs/footer2.png"}
+    ]
+    }
+}

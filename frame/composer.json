@@ -1,0 +1,88 @@
+{
+    "name": "noistudio/yii2wrapper",
+    "description": "Yii 2 Basic Project Template",
+    "keywords": ["yii2", "framework", "basic", "project template"],
+    "homepage": "http://www.yiiframework.com/",
+    "type": "project",
+    "license": "BSD-3-Clause",
+    "support": {
+        "issues": "https://github.com/yiisoft/yii2/issues?state=open",
+        "forum": "http://www.yiiframework.com/forum/",
+        "wiki": "http://www.yiiframework.com/wiki/",
+        "irc": "irc://irc.freenode.net/yii",
+        "source": "https://github.com/yiisoft/yii2"
+    },
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=5.4.0",
+        "yiisoft/yii2":"~2.0.13",
+        "yiisoft/yii2-bootstrap": "~2.0.0",
+        "yiisoft/yii2-swiftmailer": "~2.0.0",
+   
+	"noistudio/plugsystem":"dev-master",
+        "studio-42/elfinder": "^2.1",
+        "greg0/lazer-database": "1.0.*",
+         "klein/klein": "^2.1",
+         "vkcom/vk-php-sdk": "^0.1.6",
+         "facebook/graph-sdk": "^5.6" ,
+          "telegram-bot/api": "^2.3",
+          "dg/twitter-php": "^3.6",
+        "piotrooo/wsdl-creator": "^2.0"
+    },
+    "require-dev": {
+        "yiisoft/yii2-debug": "~2.0.0",
+        "yiisoft/yii2-gii": "~2.0.0",
+        "yiisoft/yii2-faker": "~2.0.0",
+
+        "codeception/base": "^2.2.3",
+        "codeception/verify": "~0.3.1",
+        "codeception/specify": "~0.4.3"
+    },
+    "config": {
+        "process-timeout": 1800
+    },
+    "scripts": {
+        "post-create-project-cmd": [
+            "yii\\composer\\Installer::postCreateProject"
+        ]
+    },
+"autoload": {
+    "psr-4": {
+        "db\\":"db/",
+        "managers\\":        "managers/",
+        "":        "plugins/",
+        "plugcomponents\\": "components/"
+    }
+  },
+    "extra": {
+        "yii\\composer\\Installer::postCreateProject": {
+            "setPermission": [
+                {
+                    "runtime": "0777",
+                    "json":"0777",
+                    "../assets": "0777",
+		    "../files": "0777",
+	            "../files/tmpfiles/": "0777",
+                    "yii": "0755"
+
+                }
+            ],
+            "generateCookieValidationKey": [
+                "config/web.php"
+            ]
+        },
+        "asset-installer-paths": {
+            "npm-asset-library": "vendor/npm",
+            "bower-asset-library": "vendor/bower"
+        }
+    },
+     "asset-vcs-driver-options": {
+            "github-no-api": true
+    },
+    "asset-pattern-skip-version": "(-build|-patch)",
+    "config": {
+    "github-oauth": {
+      "github.com": "143aee4a4ce7fbbf55da8b0e0585e19b46f32c7e"
+      }
+    }
+}

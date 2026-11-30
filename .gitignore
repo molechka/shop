@@ -1,0 +1,13 @@
+# product uploads and generated runtime
+/files/
+/frame/runtime/
+
+# editor project files
+/nbproject/
+.idea/
+Thumbs.db
+.DS_Store
+
+# live data dumps that are not source
+/clear_db_dump.sql
+/export.js

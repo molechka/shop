@@ -1,0 +1,36 @@
+<h2>Новая версия 0023</h2>
+
+<p>Исправлен баг-невидимка</p>
+<p>Изменены формы и добавлена возможность полной кастомизации внешнего вида форм</p>
+<p>Добавлена возможность автоcrop. Принцип использования следующий: </p>
+<p><textarea class="form-control" readonly>
+/files/ImageResizer::crop($path,$width,$height);
+</textarea></p>
+<p>$path это путь до изображения $width ширина,$height высота. В ответ функция возвращает скропанное изображение</p>
+
+<p>Добавлена возможность поиска для mysql версии через все поля с помощью метода like.
+Для того чтобы запустить поиск,нужно обратится по URL /content/tablename/index?q=searchfraze<br></p>
+<p>Добавлена возможность поиска для mysql версии через конкретное поле с помощью метода like.
+Для того чтобы запустить поиск,нужно обратится по URL /content/tablename/index?q=searchfraze&only=имяполя<br></p>
+<p>Добавлено поле Multiselect,для того чтобы оно работало в mysql должна быть таблица multiselect:</p>
+<p><textarea class="form-control" >CREATE TABLE IF NOT EXISTS `multiselect` (
+  `last_id` int(11) NOT NULL AUTO_INCREMENT,
+  `from_table` varchar(200) DEFAULT NULL,
+  `data_table` varchar(200) DEFAULT NULL,
+  `value` varchar(200) DEFAULT NULL,
+  `row_id` int(11) DEFAULT NULL,
+  PRIMARY KEY (`last_id`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=2 ;</textarea></p>
+<p>Добавлено поле для указания даты и времени в одном поле</p>
+<p>Исправлен баг с текстом на главной странице </p>
+<p>Исправлен баг с отправкой файлов через формы </p>
+<p>Для версий ниже 0020 </p>
+<div class="alert alert-danger">
+<p>в файле /themeadmin/name/plugin/forms/manage/setup.php замените $form['type'] == "mysql" на $this->form['type'] == "mysql"</p>
+</div>
+
+
+
+ <p>Дата обновления 2  июня 2018 год</p>
+ 
+ 
